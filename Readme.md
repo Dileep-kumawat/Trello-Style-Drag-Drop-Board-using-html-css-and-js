@@ -7,7 +7,7 @@ Drag and drop tasks smoothly between columns with visual placeholders and highli
 
 ## 🌐 Live Demo
 
-👉 **[Live Project Link]()** 
+👉 **[Live Project Link](https://dileep-kumawat.github.io/Trello-Style-Drag-Drop-Board-using-html-css-and-js/)** 
 
 ---
 
@@ -114,7 +114,7 @@ Includes:
 1. Download or clone the repository:
 
    ```
-   git clone 
+   git clone https://github.com/Dileep-kumawat/Trello-Style-Drag-Drop-Board-using-html-css-and-js.git
    ```
 2. Open `index.html` in any browser.
 3. Drag & drop tasks between columns — enjoy!
